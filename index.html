@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Phishing Detector</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Phishing Email Detector</h1>
+      <form method="post">
+        <label>From (optional)</label><input name="from_field" placeholder="sender email or name"><br>
+        <label>Subject (optional)</label><input name="subject" placeholder="subject"><br>
+        <label>Body / Email text</label><textarea name="body" rows="8" placeholder="Paste full email here..."></textarea><br>
+        <button type="submit">Check Email</button>
+      </form>
+      {% if result is defined %}
+      <div class="result">
+        <h2>Result: <span class="{{ 'phish' if result=='PHISHING' else 'legit' }}">{{ result }}</span></h2>
+        <p>Probability of phishing: <strong>{{ (prob*100)|round(2) }}%</strong></p>
+        <h3>Reasons</h3>
+        <ul>{% for r in reasons %}<li>{{ r }}</li>{% endfor %}</ul>
+      </div>
+      {% endif %}
+      <p><a href="/upload">Upload CSV for batch check</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+
+body { font-family: Arial, sans-serif; background:#f1f5f9; color:#0f172a; }
+.wrap { width:760px; margin:30px auto; }
+.card { background:white; padding:22px; border-radius:8px; box-shadow:0 6px 18px rgba(15,23,42,0.06); }
+h1 { color:#0b63d6; margin-top:0; }
+input, textarea { width:100%; padding:10px; margin:8px 0 12px 0; border:1px solid #e2e8f0; border-radius:6px; box-sizing:border-box; }
+button { background:#0b63d6; color:white; padding:10px 14px; border:none; border-radius:6px; cursor:pointer; }
+.result { margin-top:18px; padding:12px; border-left:4px solid #e2e8f0; background:#fbfdff; }
+.phish { color:#c92a2a; font-weight:700; }
+.legit { color:#198754; font-weight:700; }
